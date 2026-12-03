@@ -353,7 +353,9 @@
       e.preventDefault();
       var top = node.getBoundingClientRect().top + (window.pageYOffset || doc.documentElement.scrollTop) - 84;
       window.scrollTo({ top: top, behavior: getMotionOff() || (reduceMotionQuery && reduceMotionQuery.matches) ? 'auto' : 'smooth' });
-      if (history.replaceState) { history.replaceState(null, '', href); }
+      try {
+        if (history.replaceState) { history.replaceState(null, '', href); }
+      } catch (err) { /* file:// 或旧浏览器可能限制地址栏写入 */ }
     });
   }
 

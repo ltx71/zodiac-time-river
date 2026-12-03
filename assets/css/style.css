@@ -531,6 +531,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
   width: 560px;
   width: min(42vw, 560px);
   min-width: 360px;
+  min-height: 360px;
   aspect-ratio: 1 / 1;
   margin: 0 auto;
 }
@@ -1078,7 +1079,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .animal-keywords { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 28px; }
 .animal-keywords span { padding: 4px 12px; border: 1px solid rgba(var(--accent-rgb), .3); color: var(--accent); font-size: 10px; letter-spacing: .12em; }
 .animal-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.animal-emblem-stage { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1 / 1; max-width: 530px; justify-self: center; }
+.animal-emblem-stage { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 360px; aspect-ratio: 1 / 1; max-width: 530px; justify-self: center; }
 .emblem-glow { position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(circle, rgba(var(--accent-rgb), .18), transparent 68%); filter: blur(12px); animation: corePulse 7s ease-in-out infinite; }
 .emblem-ring { position: absolute; border-radius: 50%; pointer-events: none; }
 .emblem-ring-a { inset: 3%; border: 1px solid rgba(var(--accent-rgb), .22); }
