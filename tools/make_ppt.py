@@ -287,7 +287,7 @@ def build():
         add_text(s, a + "  /  " + b, 0.85, y, 5.0, 0.3, size=10, color=PAPER_DIM)
     add_pic_cover(s, os.path.join(PREVIEW, "animal-rat-desktop.png"), 6.65, 1.02, 6.05, 4.0, focus="center")
     add_rect(s, 6.65, 5.1, 6.05, 1.18, fill=RGBColor(0x14, 0x10, 0x0D), line=LINE, line_width=0.6)
-    add_text(s, "“子时灯火最静，鼠在檐影与谷仓之间穿行。”", 6.92, 5.27, 5.5, 0.3, size=11, color=GOLD_PALE, font="KaiTi")
+    add_text(s, "“鼠是十二生肖的开篇。它机敏、记路，也懂得在狭缝里为自己留退路。”", 6.92, 5.27, 5.5, 0.3, size=9.5, color=GOLD_PALE, font="KaiTi")
     add_text(s, "详情页把徽记、素材、性格光谱与故事放在同一个叙事场里；交互不是装饰，是让观众“进入”动物的方式。", 6.92, 5.64, 5.45, 0.45, size=8, color=MUTED, spacing=1.35)
     add_footer(s, 3)
     add_notes(s, "创意概念一句话：把生肖放回它自己的故事里。三原则是动物先行、一肖一页、星图暗线。时辰不是主角，只是地图上的刻度。")
