@@ -72,6 +72,7 @@
 │  └─ interaction-test.js     关键交互自动验收
 ├─ server/ZodiacServer.java   可选 Java 8 本地静态服务器
 ├─ docs/                      设计、运行、版权、素材、验收文档
+├─ 环境与工具/                脚本归档、ECJ 编译器、发布备份
 ├─ ppt/                       10 页演示文稿
 ├─ preview/                   页面截图与浏览器验收报告
 └─ 启动网页.bat / 启动本地服务器.bat
