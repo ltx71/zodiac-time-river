@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>生肖试炼 | 十二生肖知识测验</title>
+<meta name="description" content="十道题测测你对十二生肖的了解：动物顺序、成语、文物、世界生肖、地支与年份计算。">
+<meta name="author" content="罗天祥">
+<meta name="copyright" content="© 2026 罗天祥。保留所有权利。">
+<meta name="keywords" content="十二生肖,传统文化,时辰,网页设计,数字展览,罗天祥,张绍康">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="生肖试炼 | 十二生肖知识测验">
+<meta property="og:description" content="十道题测测你对十二生肖的了解：动物顺序、成语、文物、世界生肖、地支与年份计算。">
+<meta property="og:image" content="assets/img/cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("no-js","js");</script>
+
+</head>
+<body class="page-quiz" data-root="" data-repo="https://github.com/ltx71/zodiac-time-river">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="十二生肖·灵兽星河 首页">
+      <span class="brand-seal" aria-hidden="true">肖</span>
+      <span class="brand-text"><b>灵兽星河</b><small>THE TWELVE ZODIAC</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a class="site-nav-link" href="zodiac.html"><span>生肖图谱</span><small>ATLAS</small></a>
+        <a class="site-nav-link" href="origin.html"><span>源流</span><small>ORIGIN</small></a>
+        <a class="site-nav-link" href="culture.html"><span>文化</span><small>CULTURE</small></a>
+        <a class="site-nav-link is-active" href="quiz.html" aria-current="page"><span>生肖试炼</span><small>QUIZ</small></a>
+        <a class="site-nav-link" href="match.html"><span>合肖盘</span><small>MATCH</small></a>
+        <a class="site-nav-link" href="journey.html"><span>集印册</span><small>JOURNEY</small></a>
+    </nav>
+    <div class="header-tools">
+      <a class="seal-progress" href="journey.html" aria-label="查看集印进度">
+        <span class="seal-progress-icon" aria-hidden="true">印</span>
+        <span class="seal-progress-text" id="sealProgressText">0 / 12</span>
+      </a>
+      <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" title="切换动态效果">
+        <span class="motion-dot" aria-hidden="true"></span><span class="motion-label">动效</span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+</header>
+
+<main id="main" class="site-main ">
+<section class="sub-hero quiz-hero" aria-labelledby="quizTitle">
+  <div class="sub-hero-bg" aria-hidden="true">
+    <span class="sub-hero-glyph">试</span>
+    <span class="sub-hero-ring"></span><span class="sub-hero-ring ring-2"></span>
+    <div class="quiz-orbit" aria-hidden="true"><i>子</i><i>午</i><i>卯</i><i>酉</i><i>辰</i><i>戌</i></div>
+  </div>
+  <div class="sub-hero-inner">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">生肖试炼</span></nav>
+    <div class="sub-hero-grid">
+      <div>
+        <span class="kicker">THE TRIAL / 生肖试炼</span>
+        <h1 class="sub-title" id="quizTitle">十道题，<br><em>读懂十二生肖</em></h1>
+        <p class="sub-desc">从生肖顺序、动物性格，到成语、文物与世界传播。答错也有解释，做完会得到一张属于你的“生肖达人”等级签。</p>
+      </div>
+      <div class="quiz-hero-meta">
+        <div><span>10</span><small>道题</small></div>
+        <div><span>约 3</span><small>分钟</small></div>
+        <div><span>1</span><small>份等级签</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section quiz-section" id="quizApp">
+  <div class="quiz-shell">
+    <div class="quiz-screen quiz-start" id="quizStart">
+      <div class="quiz-start-seal" aria-hidden="true">问</div>
+      <span class="kicker">READY WHEN YOU ARE</span>
+      <h2>准备好走进<br><em>十二只生灵</em>了吗？</h2>
+      <p>共 10 道单选题，每题只有一个正确答案。选择后会立即显示解析，可以按键盘数字 1—4 作答。你的最好成绩会保存在本机。</p>
+      <div class="quiz-best" id="quizBest" hidden>本机最好成绩：<b id="quizBestScore">0</b> / 10</div>
+      <button class="btn btn-primary btn-large" id="quizStartBtn" type="button"><span>点燃第一盏灯</span><i aria-hidden="true">→</i></button>
+      <p class="micro-note">知识互动，不涉及占卜、运势或任何决策建议。</p>
+    </div>
+
+    <div class="quiz-screen quiz-play" id="quizPlay" hidden>
+      <div class="quiz-topline">
+        <span class="quiz-count">第 <b id="quizIndex">1</b> / 10 题</span>
+        <span class="quiz-score-now">得分 <b id="quizScore">0</b></span>
+      </div>
+      <div class="quiz-progress" aria-hidden="true"><i id="quizProgressBar"></i></div>
+      <div class="quiz-card" id="quizCard">
+        <span class="quiz-kicker" id="quizKicker">QUESTION 01</span>
+        <h2 id="quizQuestion">题目加载中…</h2>
+        <div class="quiz-options" id="quizOptions" role="group" aria-labelledby="quizQuestion"></div>
+        <div class="quiz-feedback" id="quizFeedback" hidden>
+          <div class="feedback-title"><span id="feedbackIcon" aria-hidden="true">✓</span><b id="feedbackTitle">回答正确</b></div>
+          <p id="feedbackText"></p>
+        </div>
+      </div>
+      <div class="quiz-actions">
+        <button class="btn btn-primary" id="quizNext" type="button" disabled><span>下一题</span><i aria-hidden="true">→</i></button>
+        <span class="quiz-hint">可用数字键 1—4 选择</span>
+      </div>
+    </div>
+
+    <div class="quiz-screen quiz-result" id="quizResult" hidden>
+      <div class="result-seal" id="resultSeal">
+        <span id="resultScore">0</span><small>/ 10</small>
+      </div>
+      <span class="kicker" id="resultKicker">TRIAL COMPLETE</span>
+      <h2 id="resultTitle">初入星河</h2>
+      <p id="resultDesc">你已走完这一轮试炼。</p>
+      <div class="result-stats">
+        <div><b id="resultRight">0</b><span>答对</span></div>
+        <div><b id="resultWrong">0</b><span>待复习</span></div>
+        <div><b id="resultBest">0</b><span>本机最佳</span></div>
+      </div>
+      <div class="result-review" id="resultReview"></div>
+      <div class="result-actions">
+        <button class="btn btn-primary" id="quizRestart" type="button"><span>再试一次</span><i aria-hidden="true">↻</i></button>
+        <a class="btn btn-ghost" href="journey.html"><span>打开集印册</span><i aria-hidden="true">印</i></a>
+        <button class="btn btn-text" id="shareResult" type="button">复制成绩文字</button>
+      </div>
+      <p class="micro-note" id="shareStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-orbit" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-seal" aria-hidden="true">十二</span>
+      <div>
+        <b>灵兽星河</b>
+        <p>把十二生肖放回故事里，<br>让每一只动物重新醒来。</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <p class="footer-label">继续漫游</p>
+      <nav aria-label="页脚导航">
+        <a href="zodiac.html">生肖图谱</a>
+        <a href="origin.html">生肖源流</a>
+        <a href="culture.html">文化生活</a>
+        <a href="quiz.html">生肖试炼</a>
+        <a href="match.html">传统合肖</a>
+        <a href="journey.html">集印册</a>
+        <a href="about.html">关于作品</a>
+        <a href="credits.html">版权与来源</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <p class="footer-label">作品信息</p>
+      <p>小组署名：罗天祥 · 张绍康</p>
+      <p>项目统筹 / 视觉 / 前端 / 文案：罗天祥</p>
+      <p class="copyright">© 2026 罗天祥。保留所有权利。<br>原创图形、界面、代码与文案未经书面许可，不得复制、改编、商用或以他人名义提交参赛。</p>
+      <p class="footer-version">v1.0.0 · 资料核验 2026-12-03</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>十二生肖 · 灵兽星河</span>
+    <span class="footer-motto">见物 · 见人 · 见天地</span>
+    <a href="credits.html">版权与来源</a>
+  </div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部"><span>↑</span></button>
+
+<noscript><div class="noscript-note">本站的星图与部分互动需要 JavaScript。页面文字、图片和所有超链接仍可正常阅读。</div></noscript>
+<script src="assets/js/zodiac-data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/quiz.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<section class="sub-hero culture-hero" aria-labelledby="cultureTitle">
+  <div class="sub-hero-bg" aria-hidden="true">
+    <span class="sub-hero-glyph">活</span>
+    <div class="culture-window"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <span class="sub-hero-ring"></span><span class="sub-hero-ring ring-2"></span>
+  </div>
+  <div class="sub-hero-inner">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">文化生活</span></nav>
+    <div class="sub-hero-grid">
+      <div>
+        <span class="kicker">LIVING CULTURE / 文化生活展</span>
+        <h1 class="sub-title" id="cultureTitle">生肖如何<br><em>活在日常？</em></h1>
+        <p class="sub-desc">它不只印在日历上。它在窗花里、在门神旁、在祖母缝的虎头鞋上，也在邮票方寸、动画银幕与今天的网页交互里。</p>
+      </div>
+      <div class="culture-hero-tags" aria-label="文化生活关键词">
+        <span>时辰</span><span>年俗</span><span>剪纸</span><span>邮票</span><span>器物</span><span>世界</span>
+        <small>六个切口，看见生肖如何进入生活</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section culture-tabs-section">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">SIX CUTS / 六个文化切片</span>
+      <h2 class="display-title">从一个符号，<br><em>走进一整套生活</em></h2>
+    </div>
+    <p class="section-intro">点击下方标签，切换六个观察角度。每一块都尽量把“知识”还原成可以看见、可以触摸的场景。</p>
+  </div>
+  <div class="culture-tabs" data-reveal>
+    <div class="culture-tablist" role="tablist" aria-label="文化主题">
+      {{TAB_BUTTONS}}
+    </div>
+    <div class="culture-panels">
+      {{TAB_PANELS}}
+    </div>
+  </div>
+</section>
+
+<section class="section craft-section" id="craftObjects">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">OBJECTS / 器物与图像</span>
+      <h2 class="display-title">四件小东西，<br><em>四种生肖的活法</em></h2>
+    </div>
+    <p class="section-intro">不直接搬运博物馆图片，而是用原创的图形语言，重新解释四类常见文化载体。真正的文物图像，请通过各馆官方渠道查看。</p>
+  </div>
+  <div class="craft-grid">
+    <article class="craft-card craft-figure" data-reveal>
+      <div class="craft-art" aria-hidden="true"><span class="craft-body"></span><span class="craft-head"></span><span class="craft-base"></span></div>
+      <span class="craft-tag">随葬明器</span>
+      <h3>生肖俑</h3>
+      <p>兽首人身，按十二支排列。隋唐墓葬中的成组生肖俑，把时间秩序带入另一个世界。</p>
+    </article>
+    <article class="craft-card craft-paper" data-reveal data-delay="60">
+      <div class="craft-art" aria-hidden="true"><span class="craft-paper-fold"></span><span class="craft-cut">肖</span><span class="craft-cut cut-b">春</span></div>
+      <span class="craft-tag">民间美术</span>
+      <h3>剪纸</h3>
+      <p>红纸折叠、剪刀游走。阳刻与阴刻之间，动物被简化成最具辨识度的轮廓，也把祝福留在了窗上。</p>
+    </article>
+    <article class="craft-card craft-stamp" data-reveal data-delay="120">
+      <div class="craft-art" aria-hidden="true"><span class="craft-stamp-frame"></span><span class="craft-stamp-char">猴</span><span class="craft-stamp-price">8分</span><span class="craft-stamp-perf"></span></div>
+      <span class="craft-tag">方寸艺术</span>
+      <h3>生肖邮票</h3>
+      <p>1980 年庚申猴票让生肖邮票成为集体记忆。此后每年一枚，十二动物在方寸之间轮转。</p>
+    </article>
+    <article class="craft-card craft-mirror" data-reveal data-delay="180">
+      <div class="craft-art" aria-hidden="true"><span class="craft-mirror-disc"></span><span class="craft-mirror-ring"></span><span class="craft-mirror-char">午</span></div>
+      <span class="craft-tag">日常器物</span>
+      <h3>铜镜与历书</h3>
+      <p>铜镜背面的生肖纹样、历书上的干支，把宇宙秩序缩进一面镜子、一张纸，交到普通人手里。</p>
+    </article>
+  </div>
+  <p class="micro-note craft-note">以上为原创图形再创作，不使用博物馆藏品影像。器物类型与历史说明见 <a class="inline-link" href="credits.html">版权与来源</a>。</p>
+</section>
+
+<section class="section game-section" id="memoryGame">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">A LITTLE GAME / 翻牌识成语</span>
+      <h2 class="display-title">六对搭档，<br><em>你能全部找出来吗？</em></h2>
+    </div>
+    <div class="game-hud">
+      <span>配对 <b id="memoryPairs">0</b> / 6</span>
+      <span>步数 <b id="memoryMoves">0</b></span>
+      <button class="btn btn-ghost btn-small" id="memoryReset" type="button"><span>重新洗牌</span><i aria-hidden="true">↻</i></button>
+    </div>
+  </div>
+  <p class="game-intro" data-reveal>翻开两张牌：一张是生肖，一张是含有它的成语。配对成功会显示成语释义。所有卡片都使用按钮元素，支持键盘与读屏操作。</p>
+  <div class="memory-grid" id="memoryGrid" data-reveal>
+    {{MEMORY_CARDS}}
+  </div>
+  <div class="game-status" id="memoryStatus" role="status" aria-live="polite">点击任意一张牌，开始配对。</div>
+</section>
+
+<section class="section facts-section">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">SMALL FACTS / 冷知识</span>
+      <h2 class="display-title">八个小知识，<br><em>让聊天多一点光</em></h2>
+    </div>
+    <p class="section-intro">它们不是玄学，而是历史、动物行为与民俗传播留下的有趣细节。</p>
+  </div>
+  <div class="fact-grid">{{COLD_FACTS}}</div>
+</section>
+
+<section class="closing-section closing-compact">
+  <div class="closing-inner" data-reveal>
+    <span class="kicker">TEST YOURSELF</span>
+    <h2>看完这些，<br><em>敢不敢来一场生肖试炼？</em></h2>
+    <div class="closing-actions">
+      <a class="btn btn-primary" href="quiz.html"><span>开始十道题</span><i aria-hidden="true">→</i></a>
+      <a class="btn btn-ghost" href="match.html"><span>去转合肖盘</span><i aria-hidden="true">✦</i></a>
+    </div>
+  </div>
+</section>

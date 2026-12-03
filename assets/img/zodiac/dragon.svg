@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="龙线描徽记"><rect width="240" height="240" rx="120" fill="#100d0b"/><circle cx="120" cy="120" r="108" fill="none" stroke="#d3ad66" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 8"/><g color="#e4c477">
+<g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M168 118c-17 10-34 7-50 14-15 6-19 20-34 22-14 2-24-7-33 1-11 10-3 25 10 26 11 1 17-8 12-16-4-6-12-5-15 0"/>
+  <path d="M169 118c-8-3-13-11-11-20 3-11 14-16 23-12 8 3 12 10 11 17-1 8-9 13-17 11l-7-2"/>
+  <path d="M192 96c8 0 14 5 14 12 0 6-5 11-12 12l-13 3"/>
+  <path d="M190 75c-10-8-12-21-4-30 4 9 10 12 17 10-5 8-4 14 1 19"/>
+  <path d="M186 46l-5-10M193 48l5-11M200 54l11-8"/>
+  <circle cx="185" cy="99" r="2.4" fill="currentColor" stroke="none"/>
+  <path d="M205 112c10 2 17 9 21 19M202 118c4 10 3 18-2 24M198 112l12-4"/>
+  <path d="M148 128l-5-11M137 133l-8-8M125 140l-7-6M111 150l-6-7"/>
+  <path d="M164 132c-4 13-11 20-22 25M145 157l-3 18M136 176l7 4M136 176l-6 8"/>
+  <path d="M114 151c-1 12-8 18-18 21M96 172l-3 17M88 190l7 4M88 190l-7 8"/>
+  <path d="M74 176c8-12 18-19 30-23M96 161c3-5 8-5 11 0M111 151c3-5 8-5 11 0M88 171c3-5 8-5 11 0" opacity=".72"/>
+  <path d="M128 111c-2-10 4-17 13-19M118 106c-5-7-4-15 1-21" opacity=".7"/>
+  <path d="M60 72l6-6M64 68l-6 5" opacity=".7"/>
+  <circle cx="215" cy="160" r="5" opacity=".65"/>
+</g>
+</g></svg>

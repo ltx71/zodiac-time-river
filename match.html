@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>合肖盘 | 传统生肖关系互动</title>
+<meta name="description" content="选择两个生肖，查看传统六合、三合、相冲、相害关系。仅作民俗文化展示，不作命理判断。">
+<meta name="author" content="罗天祥">
+<meta name="copyright" content="© 2026 罗天祥。保留所有权利。">
+<meta name="keywords" content="十二生肖,传统文化,时辰,网页设计,数字展览,罗天祥,张绍康">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="合肖盘 | 传统生肖关系互动">
+<meta property="og:description" content="选择两个生肖，查看传统六合、三合、相冲、相害关系。仅作民俗文化展示，不作命理判断。">
+<meta property="og:image" content="assets/img/cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("no-js","js");</script>
+
+</head>
+<body class="page-match" data-root="" data-repo="https://github.com/ltx71/zodiac-time-river">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="十二生肖·灵兽星河 首页">
+      <span class="brand-seal" aria-hidden="true">肖</span>
+      <span class="brand-text"><b>灵兽星河</b><small>THE TWELVE ZODIAC</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a class="site-nav-link" href="zodiac.html"><span>生肖图谱</span><small>ATLAS</small></a>
+        <a class="site-nav-link" href="origin.html"><span>源流</span><small>ORIGIN</small></a>
+        <a class="site-nav-link" href="culture.html"><span>文化</span><small>CULTURE</small></a>
+        <a class="site-nav-link" href="quiz.html"><span>生肖试炼</span><small>QUIZ</small></a>
+        <a class="site-nav-link is-active" href="match.html" aria-current="page"><span>合肖盘</span><small>MATCH</small></a>
+        <a class="site-nav-link" href="journey.html"><span>集印册</span><small>JOURNEY</small></a>
+    </nav>
+    <div class="header-tools">
+      <a class="seal-progress" href="journey.html" aria-label="查看集印进度">
+        <span class="seal-progress-icon" aria-hidden="true">印</span>
+        <span class="seal-progress-text" id="sealProgressText">0 / 12</span>
+      </a>
+      <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" title="切换动态效果">
+        <span class="motion-dot" aria-hidden="true"></span><span class="motion-label">动效</span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+</header>
+
+<main id="main" class="site-main ">
+<section class="sub-hero match-hero" aria-labelledby="matchTitle">
+  <div class="sub-hero-bg" aria-hidden="true">
+    <span class="sub-hero-glyph">合</span>
+    <span class="sub-hero-ring"></span><span class="sub-hero-ring ring-2"></span>
+    <div class="match-thread"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="sub-hero-inner">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">合肖盘</span></nav>
+    <div class="sub-hero-grid">
+      <div>
+        <span class="kicker">THE MATCHING DISC / 合肖盘</span>
+        <h1 class="sub-title" id="matchTitle">两张生肖牌，<br><em>一段传统关系</em></h1>
+        <p class="sub-desc">在传统六合、三合、六冲、六害的说法里，十二动物彼此相望。把这张盘当作民俗星图来看，而不是人际关系的判决书。</p>
+      </div>
+      <div class="match-hero-note">
+        <span aria-hidden="true">“</span>
+        <p>关系是文化想象，<br>不是人的命运。</p>
+        <small>本站仅展示传统说法</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section match-section">
+  <div class="match-app" data-reveal>
+    <div class="match-controls">
+      <div class="sign-picker" id="pickerA">
+        <label for="signA">第一张生肖牌</label>
+        <select id="signA"><option value="rat" selected="selected">鼠 · 子时时</option>
+<option value="ox">牛 · 丑时时</option>
+<option value="tiger">虎 · 寅时时</option>
+<option value="rabbit">兔 · 卯时时</option>
+<option value="dragon">龙 · 辰时时</option>
+<option value="snake">蛇 · 巳时时</option>
+<option value="horse">马 · 午时时</option>
+<option value="goat">羊 · 未时时</option>
+<option value="monkey">猴 · 申时时</option>
+<option value="rooster">鸡 · 酉时时</option>
+<option value="dog">狗 · 戌时时</option>
+<option value="pig">猪 · 亥时时</option></select>
+      </div>
+      <div class="match-bridge" aria-hidden="true">
+        <span class="bridge-ring"></span><span class="bridge-knot">合</span><span class="bridge-star">✦</span>
+      </div>
+      <div class="sign-picker" id="pickerB">
+        <label for="signB">第二张生肖牌</label>
+        <select id="signB"><option value="rat">鼠 · 子时时</option>
+<option value="ox" selected="selected">牛 · 丑时时</option>
+<option value="tiger">虎 · 寅时时</option>
+<option value="rabbit">兔 · 卯时时</option>
+<option value="dragon">龙 · 辰时时</option>
+<option value="snake">蛇 · 巳时时</option>
+<option value="horse">马 · 午时时</option>
+<option value="goat">羊 · 未时时</option>
+<option value="monkey">猴 · 申时时</option>
+<option value="rooster">鸡 · 酉时时</option>
+<option value="dog">狗 · 戌时时</option>
+<option value="pig">猪 · 亥时时</option></select>
+      </div>
+    </div>
+
+    <div class="match-stage">
+      <article class="match-sign sign-a" id="matchSignA" style="--accent:#8db7c9">
+        <span class="match-order" id="matchOrderA">01</span>
+        <span class="match-branch" id="matchBranchA">子</span>
+        <span class="match-char" id="matchCharA">鼠</span>
+        <span class="match-hour" id="matchHourA">子时 · 23:00—00:59</span>
+        <span class="match-element" id="matchElementA">水</span>
+      </article>
+
+      <div class="match-result" id="matchResult" aria-live="polite">
+        <span class="match-result-kicker" id="matchResultKicker">传统关系</span>
+        <strong class="match-result-title" id="matchResultTitle">六合</strong>
+        <p class="match-result-text" id="matchResultText">子丑相合，传统上被视为默契与互补的组合。</p>
+        <div class="match-result-links" id="matchResultLinks"></div>
+        <span class="match-result-note">仅作民俗文化展示</span>
+      </div>
+
+      <article class="match-sign sign-b" id="matchSignB" style="--accent:#c3a06a">
+        <span class="match-order" id="matchOrderB">02</span>
+        <span class="match-branch" id="matchBranchB">丑</span>
+        <span class="match-char" id="matchCharB">牛</span>
+        <span class="match-hour" id="matchHourB">丑时 · 01:00—02:59</span>
+        <span class="match-element" id="matchElementB">土</span>
+      </article>
+    </div>
+
+    <div class="match-actions">
+      <button class="btn btn-ghost" id="matchRandom" type="button"><span>随机抽一对</span><i aria-hidden="true">✦</i></button>
+      <a class="btn btn-text" href="zodiac.html">回到生肖图谱</a>
+    </div>
+    <p class="micro-note match-disclaimer">传统六合、三合、相冲、相害来自历法与术数体系，属于民俗文化范畴，并非科学结论。请勿据此判断他人性格、婚配或人生选择。本站不使用“合不合”“克不克”等绝对化表述。</p>
+  </div>
+</section>
+
+<section class="section relation-atlas">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">RELATION ATLAS / 关系速查</span>
+      <h2 class="display-title">四张表，<br><em>看懂传统关系网</em></h2>
+    </div>
+    <p class="section-intro">十二地支之间被传统术数组装成不同的关系。它们更像一张复杂的星图：有靠近，也有张力，但都不足以定义一个人。</p>
+  </div>
+  <div class="relation-table-grid">
+    <article class="relation-table" data-reveal><span class="relation-table-no">01</span><h3>六合</h3><p>子丑 · 寅亥 · 卯戌 · 辰酉 · 巳申 · 午未</p><small>六组一对一配对</small></article>
+    <article class="relation-table" data-reveal data-delay="60"><span class="relation-table-no">02</span><h3>三合</h3><p>申子辰 · 亥卯未 · 寅午戌 · 巳酉丑</p><small>四组三方组合</small></article>
+    <article class="relation-table" data-reveal data-delay="120"><span class="relation-table-no">03</span><h3>六冲</h3><p>子午 · 丑未 · 寅申 · 卯酉 · 辰戌 · 巳亥</p><small>六组相对方位</small></article>
+    <article class="relation-table" data-reveal data-delay="180"><span class="relation-table-no">04</span><h3>六害</h3><p>子未 · 丑午 · 寅巳 · 卯辰 · 申亥 · 酉戌</p><small>六组传统说法</small></article>
+  </div>
+  <p class="micro-note relation-atlas-note">以上配对采用常见传统说法，资料核验见 <a class="inline-link" href="credits.html">版权与来源</a>。</p>
+</section>
+
+<section class="closing-section closing-compact">
+  <div class="closing-inner" data-reveal>
+    <span class="kicker">DON'T STOP HERE</span>
+    <h2>关系只是入口，<br><em>故事才是目的地。</em></h2>
+    <div class="closing-actions">
+      <a class="btn btn-primary" href="zodiac.html"><span>去读十二个故事</span><i aria-hidden="true">→</i></a>
+      <a class="btn btn-ghost" href="culture.html"><span>看生肖如何生活</span><i aria-hidden="true">✦</i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-orbit" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-seal" aria-hidden="true">十二</span>
+      <div>
+        <b>灵兽星河</b>
+        <p>把十二生肖放回故事里，<br>让每一只动物重新醒来。</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <p class="footer-label">继续漫游</p>
+      <nav aria-label="页脚导航">
+        <a href="zodiac.html">生肖图谱</a>
+        <a href="origin.html">生肖源流</a>
+        <a href="culture.html">文化生活</a>
+        <a href="quiz.html">生肖试炼</a>
+        <a href="match.html">传统合肖</a>
+        <a href="journey.html">集印册</a>
+        <a href="about.html">关于作品</a>
+        <a href="credits.html">版权与来源</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <p class="footer-label">作品信息</p>
+      <p>小组署名：罗天祥 · 张绍康</p>
+      <p>项目统筹 / 视觉 / 前端 / 文案：罗天祥</p>
+      <p class="copyright">© 2026 罗天祥。保留所有权利。<br>原创图形、界面、代码与文案未经书面许可，不得复制、改编、商用或以他人名义提交参赛。</p>
+      <p class="footer-version">v1.0.0 · 资料核验 2026-12-03</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>十二生肖 · 灵兽星河</span>
+    <span class="footer-motto">见物 · 见人 · 见天地</span>
+    <a href="credits.html">版权与来源</a>
+  </div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部"><span>↑</span></button>
+
+<noscript><div class="noscript-note">本站的星图与部分互动需要 JavaScript。页面文字、图片和所有超链接仍可正常阅读。</div></noscript>
+<script src="assets/js/zodiac-data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/match.js" defer></script>
+</body>
+</html>

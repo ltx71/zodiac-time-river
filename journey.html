@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>集印册 | 把十二枚生肖印章带回家</title>
+<meta name="description" content="每抵达一个生肖详情页，就会自动点亮一枚印章；集齐后可生成专属漫游证书。">
+<meta name="author" content="罗天祥">
+<meta name="copyright" content="© 2026 罗天祥。保留所有权利。">
+<meta name="keywords" content="十二生肖,传统文化,时辰,网页设计,数字展览,罗天祥,张绍康">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="集印册 | 把十二枚生肖印章带回家">
+<meta property="og:description" content="每抵达一个生肖详情页，就会自动点亮一枚印章；集齐后可生成专属漫游证书。">
+<meta property="og:image" content="assets/img/cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("no-js","js");</script>
+
+</head>
+<body class="page-journey" data-root="" data-repo="https://github.com/ltx71/zodiac-time-river">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="十二生肖·灵兽星河 首页">
+      <span class="brand-seal" aria-hidden="true">肖</span>
+      <span class="brand-text"><b>灵兽星河</b><small>THE TWELVE ZODIAC</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a class="site-nav-link" href="zodiac.html"><span>生肖图谱</span><small>ATLAS</small></a>
+        <a class="site-nav-link" href="origin.html"><span>源流</span><small>ORIGIN</small></a>
+        <a class="site-nav-link" href="culture.html"><span>文化</span><small>CULTURE</small></a>
+        <a class="site-nav-link" href="quiz.html"><span>生肖试炼</span><small>QUIZ</small></a>
+        <a class="site-nav-link" href="match.html"><span>合肖盘</span><small>MATCH</small></a>
+        <a class="site-nav-link is-active" href="journey.html" aria-current="page"><span>集印册</span><small>JOURNEY</small></a>
+    </nav>
+    <div class="header-tools">
+      <a class="seal-progress" href="journey.html" aria-label="查看集印进度">
+        <span class="seal-progress-icon" aria-hidden="true">印</span>
+        <span class="seal-progress-text" id="sealProgressText">0 / 12</span>
+      </a>
+      <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" title="切换动态效果">
+        <span class="motion-dot" aria-hidden="true"></span><span class="motion-label">动效</span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+</header>
+
+<main id="main" class="site-main ">
+<section class="sub-hero journey-hero" aria-labelledby="journeyTitle">
+  <div class="sub-hero-bg" aria-hidden="true">
+    <span class="sub-hero-glyph">印</span>
+    <span class="sub-hero-ring"></span><span class="sub-hero-ring ring-2"></span>
+    <div class="journey-stars" aria-hidden="true"><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i></div>
+  </div>
+  <div class="sub-hero-inner">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">集印册</span></nav>
+    <div class="sub-hero-grid">
+      <div>
+        <span class="kicker">THE PASSPORT / 集印册</span>
+        <h1 class="sub-title" id="journeyTitle">把十二枚<br><em>生肖印章带回家</em></h1>
+        <p class="sub-desc">每抵达一个生肖详情页，就会自动点亮一枚印章。集齐十二枚，可以生成一张写着你名字的“生肖漫游者”证书。</p>
+      </div>
+      <div class="journey-progress-card">
+        <div class="journey-ring" id="journeyRing" style="--progress:0">
+          <div class="journey-ring-inner"><strong id="journeyCount">0</strong><small>/ 12</small></div>
+        </div>
+        <span class="journey-ring-label" id="journeyRingLabel">尚未启程</span>
+        <p>印章保存在本机浏览器，不上传服务器。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section passport-section">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">YOUR COLLECTION</span>
+      <h2 class="display-title">十二枚印，<br><em>十二次抵达</em></h2>
+    </div>
+    <div class="passport-tools">
+      <button class="btn btn-ghost btn-small" id="journeyReset" type="button"><span>清空集印</span><i aria-hidden="true">↻</i></button>
+      <a class="btn btn-text" href="zodiac.html">去补未至的生肖</a>
+    </div>
+  </div>
+
+  <div class="passport" data-reveal>
+    <div class="passport-head">
+      <div><span class="passport-eyebrow">CELESTIAL PASSPORT</span><h3>生肖漫游者 · 集印册</h3></div>
+      <div class="passport-meta"><span>持册人 <b id="passportOwner">访客</b></span><span>编号 <b id="passportNo">—</b></span></div>
+    </div>
+    <div class="stamp-grid" id="stampGrid">
+      
+<a class="stamp-slot" href="animals/rat.html" data-stamp="rat" style="--accent:#8db7c9;--accent-rgb:141,183,201" aria-label="鼠印章，尚未点亮">
+  <span class="stamp-order">01</span>
+  <span class="stamp-char" aria-hidden="true">鼠</span>
+  <span class="stamp-branch">子</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/ox.html" data-stamp="ox" style="--accent:#c3a06a;--accent-rgb:195,160,106" aria-label="牛印章，尚未点亮">
+  <span class="stamp-order">02</span>
+  <span class="stamp-char" aria-hidden="true">牛</span>
+  <span class="stamp-branch">丑</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/tiger.html" data-stamp="tiger" style="--accent:#e08a4b;--accent-rgb:224,138,75" aria-label="虎印章，尚未点亮">
+  <span class="stamp-order">03</span>
+  <span class="stamp-char" aria-hidden="true">虎</span>
+  <span class="stamp-branch">寅</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/rabbit.html" data-stamp="rabbit" style="--accent:#d9b8c8;--accent-rgb:217,184,200" aria-label="兔印章，尚未点亮">
+  <span class="stamp-order">04</span>
+  <span class="stamp-char" aria-hidden="true">兔</span>
+  <span class="stamp-branch">卯</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/dragon.html" data-stamp="dragon" style="--accent:#e4c477;--accent-rgb:228,196,119" aria-label="龙印章，尚未点亮">
+  <span class="stamp-order">05</span>
+  <span class="stamp-char" aria-hidden="true">龙</span>
+  <span class="stamp-branch">辰</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/snake.html" data-stamp="snake" style="--accent:#7fa38b;--accent-rgb:127,163,139" aria-label="蛇印章，尚未点亮">
+  <span class="stamp-order">06</span>
+  <span class="stamp-char" aria-hidden="true">蛇</span>
+  <span class="stamp-branch">巳</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/horse.html" data-stamp="horse" style="--accent:#d65b43;--accent-rgb:214,91,67" aria-label="马印章，尚未点亮">
+  <span class="stamp-order">07</span>
+  <span class="stamp-char" aria-hidden="true">马</span>
+  <span class="stamp-branch">午</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/goat.html" data-stamp="goat" style="--accent:#cdb78c;--accent-rgb:205,183,140" aria-label="羊印章，尚未点亮">
+  <span class="stamp-order">08</span>
+  <span class="stamp-char" aria-hidden="true">羊</span>
+  <span class="stamp-branch">未</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/monkey.html" data-stamp="monkey" style="--accent:#b59470;--accent-rgb:181,148,112" aria-label="猴印章，尚未点亮">
+  <span class="stamp-order">09</span>
+  <span class="stamp-char" aria-hidden="true">猴</span>
+  <span class="stamp-branch">申</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/rooster.html" data-stamp="rooster" style="--accent:#d58b68;--accent-rgb:213,139,104" aria-label="鸡印章，尚未点亮">
+  <span class="stamp-order">10</span>
+  <span class="stamp-char" aria-hidden="true">鸡</span>
+  <span class="stamp-branch">酉</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/dog.html" data-stamp="dog" style="--accent:#b09a75;--accent-rgb:176,154,117" aria-label="狗印章，尚未点亮">
+  <span class="stamp-order">11</span>
+  <span class="stamp-char" aria-hidden="true">狗</span>
+  <span class="stamp-branch">戌</span>
+  <span class="stamp-state">未至</span>
+</a>
+
+<a class="stamp-slot" href="animals/pig.html" data-stamp="pig" style="--accent:#d59a9f;--accent-rgb:213,154,159" aria-label="猪印章，尚未点亮">
+  <span class="stamp-order">12</span>
+  <span class="stamp-char" aria-hidden="true">猪</span>
+  <span class="stamp-branch">亥</span>
+  <span class="stamp-state">未至</span>
+</a>
+    </div>
+    <div class="passport-foot">
+      <span>抵达即盖印 · 不设排名 · 不必赶路</span>
+      <span class="passport-seal" aria-hidden="true">漫游</span>
+    </div>
+  </div>
+  <p class="passport-tip" id="passportTip" role="status" aria-live="polite">还差 12 枚印章。挑一扇门，开始你的时辰旅行。</p>
+  <div class="missing-links" id="missingLinks" aria-label="尚未抵达的生肖"></div>
+</section>
+
+<section class="section certificate-section" id="certificate">
+  <div class="certificate-layout">
+    <div class="certificate-copy" data-reveal>
+      <span class="kicker">MAKE IT YOURS / 专属证书</span>
+      <h2 class="display-title">把这段旅行，<br><em>写成一张证书</em></h2>
+      <p>输入你的名字，生成一张可保存的 PNG 证书。它记录的是你走过的页面，不是任何排名或命理结论。至少点亮一枚印章后即可生成。</p>
+      <form class="certificate-form" id="certificateForm">
+        <label for="visitorName">证书上的名字</label>
+        <input id="visitorName" name="visitorName" type="text" maxlength="12" placeholder="例如：罗天祥" autocomplete="off">
+        <button class="btn btn-primary" type="submit"><span>生成我的证书</span><i aria-hidden="true">✦</i></button>
+      </form>
+      <p class="micro-note">名字只用于本地 Canvas 绘制，不会发送到任何服务器。证书底部的作品署名与版权信息不可移除。</p>
+      <div class="certificate-actions" id="certificateActions" hidden>
+        <a class="btn btn-ghost" id="downloadCert" href="#" download="十二生肖集印证书-罗天祥.png"><span>保存 PNG 证书</span><i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+    <div class="certificate-preview" data-reveal data-delay="80">
+      <canvas id="certificateCanvas" width="1600" height="1000" aria-label="十二生肖集印证书预览"></canvas>
+      <div class="certificate-placeholder" id="certificatePlaceholder">
+        <span class="cert-placeholder-seal">证</span>
+        <p>输入名字并点亮至少一枚印章<br>即可在这里预览你的证书</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing-section closing-compact">
+  <div class="closing-inner" data-reveal>
+    <span class="kicker">A GENTLE REMINDER</span>
+    <h2>不必一次走完。<br><em>好的展览，值得慢慢看。</em></h2>
+    <p>集印册只是路标，不是任务清单。下次打开浏览器，印章还会在这里等你。</p>
+    <div class="closing-actions">
+      <a class="btn btn-primary" href="zodiac.html"><span>继续漫游</span><i aria-hidden="true">→</i></a>
+      <a class="btn btn-ghost" href="index.html"><span>回到首页</span><i aria-hidden="true">✦</i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-orbit" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-seal" aria-hidden="true">十二</span>
+      <div>
+        <b>灵兽星河</b>
+        <p>把十二生肖放回故事里，<br>让每一只动物重新醒来。</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <p class="footer-label">继续漫游</p>
+      <nav aria-label="页脚导航">
+        <a href="zodiac.html">生肖图谱</a>
+        <a href="origin.html">生肖源流</a>
+        <a href="culture.html">文化生活</a>
+        <a href="quiz.html">生肖试炼</a>
+        <a href="match.html">传统合肖</a>
+        <a href="journey.html">集印册</a>
+        <a href="about.html">关于作品</a>
+        <a href="credits.html">版权与来源</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <p class="footer-label">作品信息</p>
+      <p>小组署名：罗天祥 · 张绍康</p>
+      <p>项目统筹 / 视觉 / 前端 / 文案：罗天祥</p>
+      <p class="copyright">© 2026 罗天祥。保留所有权利。<br>原创图形、界面、代码与文案未经书面许可，不得复制、改编、商用或以他人名义提交参赛。</p>
+      <p class="footer-version">v1.0.0 · 资料核验 2026-12-03</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>十二生肖 · 灵兽星河</span>
+    <span class="footer-motto">见物 · 见人 · 见天地</span>
+    <a href="credits.html">版权与来源</a>
+  </div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部"><span>↑</span></button>
+
+<noscript><div class="noscript-note">本站的星图与部分互动需要 JavaScript。页面文字、图片和所有超链接仍可正常阅读。</div></noscript>
+<script src="assets/js/zodiac-data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/journey.js" defer></script>
+</body>
+</html>

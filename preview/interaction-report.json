@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "name": "寻肖 2006 → 狗",
+      "pass": true,
+      "detail": "狗2006 年 · 属狗 · 地支戌进入狗的故事 →戌时 19:00–20:59 · 地支属土。这里按“春节换肖”的通俗算法计算；立春换肖等说法并存，春节或立春",
+      "errors": []
+    },
+    {
+      "name": "文化选项卡切换",
+      "pass": true,
+      "detail": "{\"selected\":\"true\",\"visible\":true,\"hidden\":true}",
+      "errors": []
+    },
+    {
+      "name": "翻牌识成语全部配对",
+      "pass": true,
+      "detail": "{\"pairs\":\"6\",\"matched\":12,\"status\":\"六对成语全部找到！你已经把六只动物请回了语言里。\"}",
+      "errors": []
+    },
+    {
+      "name": "合肖盘 龙 + 鸡 → 六合",
+      "pass": true,
+      "detail": "六合|龙与鸡在传统六合说法中被视为一组配对，常被解释为互补与默契。它属于民俗星图，不是对人的判决。",
+      "errors": []
+    },
+    {
+      "name": "合肖盘 鼠 + 马 → 相冲",
+      "pass": true,
+      "detail": "相冲",
+      "errors": []
+    },
+    {
+      "name": "生肖试炼十题全对",
+      "pass": true,
+      "detail": "{\"score\":\"10\",\"right\":\"10\",\"title\":\"生肖通\",\"visible\":true}",
+      "errors": []
+    },
+    {
+      "name": "集印册读取十二枚印章",
+      "pass": true,
+      "detail": "count=12, stamps=12",
+      "errors": []
+    },
+    {
+      "name": "Canvas 证书生成",
+      "pass": true,
+      "detail": "{\"actions\":true,\"data\":\"data:image/png;base64,\",\"label\":\"罗天祥的生肖漫游证书，已集 12 枚印章\"}",
+      "errors": []
+    },
+    {
+      "name": "动效开关可逆",
+      "pass": true,
+      "detail": "off=true, on=true",
+      "errors": []
+    }
+  ],
+  "errors": []
+}

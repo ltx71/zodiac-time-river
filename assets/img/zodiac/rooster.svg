@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="鸡线描徽记"><rect width="240" height="240" rx="120" fill="#100d0b"/><circle cx="120" cy="120" r="108" fill="none" stroke="#d3ad66" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 8"/><g color="#d58b68">
+<g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M110 68c-5-13 2-22 11-24-1 10 4 16 12 17-5-12 0-22 10-25 1 12 6 17 12 17"/>
+  <path d="M112 88c-8 8-11 18-10 29-13 10-19 27-14 43 7 22 31 31 50 20 18-10 22-32 12-49-6-10-7-22-14-31-6-8-16-13-24-12z"/>
+  <path d="M140 98l18 6-18 7z"/>
+  <path d="M139 111c-2 9 0 14 5 16 4-3 6-8 6-15"/>
+  <circle cx="133" cy="94" r="2.5" fill="currentColor" stroke="none"/>
+  <path d="M89 151c-25-12-40-2-45 15 15-3 26 2 34 12-9-23 8-21 19-14"/>
+  <path d="M89 151c-4-17 3-25 13-31" opacity=".7"/>
+  <path d="M108 180v12M111 192l-8 4M111 192l8 4M131 180v12M134 192l-8 4M134 192l8 4"/>
+  <path d="M58 59l8 3M62 55l-8 3" opacity=".65"/>
+</g>
+</g></svg>

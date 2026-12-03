@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="猪线描徽记"><rect width="240" height="240" rx="120" fill="#100d0b"/><circle cx="120" cy="120" r="108" fill="none" stroke="#d3ad66" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 8"/><g color="#d59a9f">
+<g fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M84 92c-11-14-8-29 6-32 8-2 15 3 19 12M156 92c11-14 8-29-6-32-8-2-15 3-19 12"/>
+  <path d="M84 102c0-20 16-32 36-32s36 12 36 32v22c0 22-16 38-36 38s-36-16-36-38z"/>
+  <ellipse cx="120" cy="132" rx="24" ry="16"/>
+  <circle cx="112" cy="131" r="2.2" fill="currentColor" stroke="none"/>
+  <circle cx="128" cy="131" r="2.2" fill="currentColor" stroke="none"/>
+  <path d="M110 143c7 5 13 5 20 0"/>
+  <circle cx="102" cy="102" r="2.4" fill="currentColor" stroke="none"/>
+  <circle cx="138" cy="102" r="2.4" fill="currentColor" stroke="none"/>
+  <path d="M78 166c6 12 20 20 42 20s36-8 42-20"/>
+  <path d="M173 173c15 1 21 12 12 20-7 6-17 1-15-7 1-6 8-7 11-3" opacity=".8"/>
+  <path d="M55 62l7 4M59 58l-7 4" opacity=".6"/>
+</g>
+</g></svg>

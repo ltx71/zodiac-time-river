@@ -1,0 +1,17 @@
+# 浏览器验收临时配置
+preview/edge-*/
+preview/*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# Office / 系统临时文件
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地服务器日志
+server/*.log

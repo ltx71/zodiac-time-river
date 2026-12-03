@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+  <radialGradient id="g" cx="30%" cy="30%" r="80%"><stop offset="0" stop-color="#3a1712"/><stop offset="1" stop-color="#0b0908"/></radialGradient>
+  <pattern id="s" width="80" height="80" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#d3ad66" opacity=".35"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#s)"/>
+<circle cx="900" cy="315" r="220" fill="none" stroke="#d3ad66" stroke-opacity=".35"/>
+<circle cx="900" cy="315" r="165" fill="none" stroke="#d3ad66" stroke-opacity=".2" stroke-dasharray="3 10"/>
+<text x="80" y="205" font-family="KaiTi,STKaiti,serif" font-size="150" fill="#f3e7d1">十二生肖</text>
+<text x="88" y="285" font-family="Microsoft YaHei,sans-serif" font-size="34" letter-spacing="12" fill="#d3ad66">灵兽星河</text>
+<text x="94" y="370" font-family="Microsoft YaHei,sans-serif" font-size="25" fill="#cbbda8">十二只生灵，一部中国想象史</text>
+<text x="94" y="545" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#8f8375">罗天祥 · 张绍康 小组作品</text>
+<text x="900" y="300" text-anchor="middle" font-family="KaiTi,STKaiti,serif" font-size="220" fill="#c53b2d">肖</text>
+<text x="900" y="370" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="18" letter-spacing="8" fill="#d3ad66">THE TWELVE ZODIAC</text>
+</svg>

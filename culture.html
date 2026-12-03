@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>生肖如何活在日常 | 文化生活展</title>
+<meta name="description" content="动物性格、年俗、剪纸、邮票与世界回响：十二生肖如何进入中国人的日常审美。">
+<meta name="author" content="罗天祥">
+<meta name="copyright" content="© 2026 罗天祥。保留所有权利。">
+<meta name="keywords" content="十二生肖,传统文化,时辰,网页设计,数字展览,罗天祥,张绍康">
+<meta name="theme-color" content="#0c0a09">
+<meta property="og:type" content="website">
+<meta property="og:title" content="生肖如何活在日常 | 文化生活展">
+<meta property="og:description" content="动物性格、年俗、剪纸、邮票与世界回响：十二生肖如何进入中国人的日常审美。">
+<meta property="og:image" content="assets/img/cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className=document.documentElement.className.replace("no-js","js");</script>
+
+</head>
+<body class="page-culture" data-root="" data-repo="https://github.com/ltx71/zodiac-time-river">
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="十二生肖·灵兽星河 首页">
+      <span class="brand-seal" aria-hidden="true">肖</span>
+      <span class="brand-text"><b>灵兽星河</b><small>THE TWELVE ZODIAC</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a class="site-nav-link" href="zodiac.html"><span>生肖图谱</span><small>ATLAS</small></a>
+        <a class="site-nav-link" href="origin.html"><span>源流</span><small>ORIGIN</small></a>
+        <a class="site-nav-link is-active" href="culture.html" aria-current="page"><span>文化</span><small>CULTURE</small></a>
+        <a class="site-nav-link" href="quiz.html"><span>生肖试炼</span><small>QUIZ</small></a>
+        <a class="site-nav-link" href="match.html"><span>合肖盘</span><small>MATCH</small></a>
+        <a class="site-nav-link" href="journey.html"><span>集印册</span><small>JOURNEY</small></a>
+    </nav>
+    <div class="header-tools">
+      <a class="seal-progress" href="journey.html" aria-label="查看集印进度">
+        <span class="seal-progress-icon" aria-hidden="true">印</span>
+        <span class="seal-progress-text" id="sealProgressText">0 / 12</span>
+      </a>
+      <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" title="切换动态效果">
+        <span class="motion-dot" aria-hidden="true"></span><span class="motion-label">动效</span>
+      </button>
+    </div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollBar"></i></div>
+</header>
+
+<main id="main" class="site-main ">
+<section class="sub-hero culture-hero" aria-labelledby="cultureTitle">
+  <div class="sub-hero-bg" aria-hidden="true">
+    <span class="sub-hero-glyph">活</span>
+    <div class="culture-window"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <span class="sub-hero-ring"></span><span class="sub-hero-ring ring-2"></span>
+  </div>
+  <div class="sub-hero-inner">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">文化生活</span></nav>
+    <div class="sub-hero-grid">
+      <div>
+        <span class="kicker">LIVING CULTURE / 文化生活展</span>
+        <h1 class="sub-title" id="cultureTitle">生肖如何<br><em>活在日常？</em></h1>
+        <p class="sub-desc">它不只印在日历上。它在窗花里、在门神旁、在祖母缝的虎头鞋上，也在邮票方寸、动画银幕与今天的网页交互里。</p>
+      </div>
+      <div class="culture-hero-tags" aria-label="文化生活关键词">
+        <span>时辰</span><span>年俗</span><span>剪纸</span><span>邮票</span><span>器物</span><span>世界</span>
+        <small>六个切口，看见生肖如何进入生活</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section culture-tabs-section">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">SIX CUTS / 六个文化切片</span>
+      <h2 class="display-title">从一个符号，<br><em>走进一整套生活</em></h2>
+    </div>
+    <p class="section-intro">点击下方标签，切换六个观察角度。每一块都尽量把“知识”还原成可以看见、可以触摸的场景。</p>
+  </div>
+  <div class="culture-tabs" data-reveal>
+    <div class="culture-tablist" role="tablist" aria-label="文化主题">
+      <button class="culture-tab is-active" type="button" role="tab" id="tab-time" aria-controls="panel-time" aria-selected="true" tabindex="0" data-tab="time"><span>01</span>时辰</button>
+<button class="culture-tab" type="button" role="tab" id="tab-year" aria-controls="panel-year" aria-selected="false" tabindex="-1" data-tab="year"><span>02</span>年俗</button>
+<button class="culture-tab" type="button" role="tab" id="tab-paper" aria-controls="panel-paper" aria-selected="false" tabindex="-1" data-tab="paper"><span>03</span>剪纸</button>
+<button class="culture-tab" type="button" role="tab" id="tab-stamp" aria-controls="panel-stamp" aria-selected="false" tabindex="-1" data-tab="stamp"><span>04</span>邮票</button>
+<button class="culture-tab" type="button" role="tab" id="tab-world" aria-controls="panel-world" aria-selected="false" tabindex="-1" data-tab="world"><span>05</span>世界</button>
+    </div>
+    <div class="culture-panels">
+      
+<div class="culture-panel is-active" role="tabpanel" id="panel-time" aria-labelledby="tab-time" data-panel="time">
+  <div class="culture-panel-text">
+    <span class="panel-kicker">CULTURE / 01</span>
+    <h3>十二时辰，一日一生肖</h3>
+    <p>古人把一日分为十二时辰，每个时辰对应一个地支与一种动物。子时鼠最活跃，丑时牛反刍，寅时虎下山……这不是简单的动物对照，而是一套把天光、物候与生活节律编织起来的时间语言。</p>
+    <a class="text-link" href="zodiac.html">沿着这条线索继续 <i aria-hidden="true">→</i></a>
+  </div>
+  <div class="culture-visual visual-twelve" aria-hidden="true">
+    <div class="visual-sun"></div><div class="visual-ring"></div><div class="visual-animal">子</div><div class="visual-grid"></div>
+  </div>
+</div>
+
+<div class="culture-panel" role="tabpanel" id="panel-year" aria-labelledby="tab-year" data-panel="year" hidden>
+  <div class="culture-panel-text">
+    <span class="panel-kicker">CULTURE / 02</span>
+    <h3>从门楣到餐桌的祝福</h3>
+    <p>生肖年进入春节，年画、春联、窗花、红包与“本命年”红绳共同组成年节视觉。生肖不只是年份标签，它让每一年都有了可辨认的性格与可讲述的故事。</p>
+    <a class="text-link" href="culture.html#craftObjects">沿着这条线索继续 <i aria-hidden="true">→</i></a>
+  </div>
+  <div class="culture-visual visual-spring" aria-hidden="true">
+    <div class="visual-sun"></div><div class="visual-ring"></div><div class="visual-animal">春</div><div class="visual-grid"></div>
+  </div>
+</div>
+
+<div class="culture-panel" role="tabpanel" id="panel-paper" aria-labelledby="tab-paper" data-panel="paper" hidden>
+  <div class="culture-panel-text">
+    <span class="panel-kicker">CULTURE / 03</span>
+    <h3>一把剪刀，让动物醒来</h3>
+    <p>剪纸艺人以阳刻、阴刻与锯齿纹塑造生肖。红纸上的鼠、牛、虎、兔不只求形似，更讲究“口彩”：蝙蝠与鹿、鱼与莲、羊与阳，图像之间藏着谐音与祝愿。</p>
+    <a class="text-link" href="culture.html#craftObjects">沿着这条线索继续 <i aria-hidden="true">→</i></a>
+  </div>
+  <div class="culture-visual visual-paper" aria-hidden="true">
+    <div class="visual-sun"></div><div class="visual-ring"></div><div class="visual-animal">剪</div><div class="visual-grid"></div>
+  </div>
+</div>
+
+<div class="culture-panel" role="tabpanel" id="panel-stamp" aria-labelledby="tab-stamp" data-panel="stamp" hidden>
+  <div class="culture-panel-text">
+    <span class="panel-kicker">CULTURE / 04</span>
+    <h3>方寸之间的国家记忆</h3>
+    <p>1980 年庚申猴票由黄永玉设计，成为中国生肖邮票的代表作。此后每年一枚生肖邮票，让十二动物以微型艺术的方式进入通信与收藏。</p>
+    <a class="text-link" href="culture.html#craftObjects">沿着这条线索继续 <i aria-hidden="true">→</i></a>
+  </div>
+  <div class="culture-visual visual-stamp" aria-hidden="true">
+    <div class="visual-sun"></div><div class="visual-ring"></div><div class="visual-animal">邮</div><div class="visual-grid"></div>
+  </div>
+</div>
+
+<div class="culture-panel" role="tabpanel" id="panel-world" aria-labelledby="tab-world" data-panel="world" hidden>
+  <div class="culture-panel-text">
+    <span class="panel-kicker">CULTURE / 05</span>
+    <h3>同一套生肖，不同的本地想象</h3>
+    <p>受汉文化影响，日本、韩国、越南等地都有生肖传统。越南常以猫代兔，日本生肖中的“猪”多指野猪。传播不是复制，而是一次次本地化的再创造。</p>
+    <a class="text-link" href="origin.html">沿着这条线索继续 <i aria-hidden="true">→</i></a>
+  </div>
+  <div class="culture-visual visual-world" aria-hidden="true">
+    <div class="visual-sun"></div><div class="visual-ring"></div><div class="visual-animal">界</div><div class="visual-grid"></div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="section craft-section" id="craftObjects">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">OBJECTS / 器物与图像</span>
+      <h2 class="display-title">四件小东西，<br><em>四种生肖的活法</em></h2>
+    </div>
+    <p class="section-intro">不直接搬运博物馆图片，而是用原创的图形语言，重新解释四类常见文化载体。真正的文物图像，请通过各馆官方渠道查看。</p>
+  </div>
+  <div class="craft-grid">
+    <article class="craft-card craft-figure" data-reveal>
+      <div class="craft-art" aria-hidden="true"><span class="craft-body"></span><span class="craft-head"></span><span class="craft-base"></span></div>
+      <span class="craft-tag">随葬明器</span>
+      <h3>生肖俑</h3>
+      <p>兽首人身，按十二支排列。隋唐墓葬中的成组生肖俑，把时间秩序带入另一个世界。</p>
+    </article>
+    <article class="craft-card craft-paper" data-reveal data-delay="60">
+      <div class="craft-art" aria-hidden="true"><span class="craft-paper-fold"></span><span class="craft-cut">肖</span><span class="craft-cut cut-b">春</span></div>
+      <span class="craft-tag">民间美术</span>
+      <h3>剪纸</h3>
+      <p>红纸折叠、剪刀游走。阳刻与阴刻之间，动物被简化成最具辨识度的轮廓，也把祝福留在了窗上。</p>
+    </article>
+    <article class="craft-card craft-stamp" data-reveal data-delay="120">
+      <div class="craft-art" aria-hidden="true"><span class="craft-stamp-frame"></span><span class="craft-stamp-char">猴</span><span class="craft-stamp-price">8分</span><span class="craft-stamp-perf"></span></div>
+      <span class="craft-tag">方寸艺术</span>
+      <h3>生肖邮票</h3>
+      <p>1980 年庚申猴票让生肖邮票成为集体记忆。此后每年一枚，十二动物在方寸之间轮转。</p>
+    </article>
+    <article class="craft-card craft-mirror" data-reveal data-delay="180">
+      <div class="craft-art" aria-hidden="true"><span class="craft-mirror-disc"></span><span class="craft-mirror-ring"></span><span class="craft-mirror-char">午</span></div>
+      <span class="craft-tag">日常器物</span>
+      <h3>铜镜与历书</h3>
+      <p>铜镜背面的生肖纹样、历书上的干支，把宇宙秩序缩进一面镜子、一张纸，交到普通人手里。</p>
+    </article>
+  </div>
+  <p class="micro-note craft-note">以上为原创图形再创作，不使用博物馆藏品影像。器物类型与历史说明见 <a class="inline-link" href="credits.html">版权与来源</a>。</p>
+</section>
+
+<section class="section game-section" id="memoryGame">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">A LITTLE GAME / 翻牌识成语</span>
+      <h2 class="display-title">六对搭档，<br><em>你能全部找出来吗？</em></h2>
+    </div>
+    <div class="game-hud">
+      <span>配对 <b id="memoryPairs">0</b> / 6</span>
+      <span>步数 <b id="memoryMoves">0</b></span>
+      <button class="btn btn-ghost btn-small" id="memoryReset" type="button"><span>重新洗牌</span><i aria-hidden="true">↻</i></button>
+    </div>
+  </div>
+  <p class="game-intro" data-reveal>翻开两张牌：一张是生肖，一张是含有它的成语。配对成功会显示成语释义。所有卡片都使用按钮元素，支持键盘与读屏操作。</p>
+  <div class="memory-grid" id="memoryGrid" data-reveal>
+    <button class="memory-card" type="button" data-pair="0" data-kind="animal" aria-label="翻牌：生肖鼠" data-meaning="想除害又怕伤及器物，比喻做事有所顾忌。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>鼠</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="1" data-kind="idiom" aria-label="翻牌：成语汗牛充栋" data-meaning="书多得让牛出汗、堆满屋子，形容藏书极多。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">汗牛充栋</b><small>含“牛”</small></span></button>
+<button class="memory-card" type="button" data-pair="0" data-kind="idiom" aria-label="翻牌：成语投鼠忌器" data-meaning="想除害又怕伤及器物，比喻做事有所顾忌。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">投鼠忌器</b><small>含“鼠”</small></span></button>
+<button class="memory-card" type="button" data-pair="2" data-kind="idiom" aria-label="翻牌：成语如虎添翼" data-meaning="强者得到助力，变得更加强大。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">如虎添翼</b><small>含“虎”</small></span></button>
+<button class="memory-card" type="button" data-pair="1" data-kind="animal" aria-label="翻牌：生肖牛" data-meaning="书多得让牛出汗、堆满屋子，形容藏书极多。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>牛</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="4" data-kind="animal" aria-label="翻牌：生肖马" data-meaning="事情顺利，很快取得成功。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>马</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="2" data-kind="animal" aria-label="翻牌：生肖虎" data-meaning="强者得到助力，变得更加强大。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>虎</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="3" data-kind="idiom" aria-label="翻牌：成语画龙点睛" data-meaning="在关键处补上一笔，使整体顿然生动。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">画龙点睛</b><small>含“龙”</small></span></button>
+<button class="memory-card" type="button" data-pair="3" data-kind="animal" aria-label="翻牌：生肖龙" data-meaning="在关键处补上一笔，使整体顿然生动。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>龙</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="5" data-kind="animal" aria-label="翻牌：生肖羊" data-meaning="出了问题及时补救，还不算晚。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b>羊</b><small>生肖</small></span></button>
+<button class="memory-card" type="button" data-pair="4" data-kind="idiom" aria-label="翻牌：成语马到成功" data-meaning="事情顺利，很快取得成功。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">马到成功</b><small>含“马”</small></span></button>
+<button class="memory-card" type="button" data-pair="5" data-kind="idiom" aria-label="翻牌：成语亡羊补牢" data-meaning="出了问题及时补救，还不算晚。"><span class="memory-front" aria-hidden="true">肖</span><span class="memory-back"><b class="memory-idiom">亡羊补牢</b><small>含“羊”</small></span></button>
+  </div>
+  <div class="game-status" id="memoryStatus" role="status" aria-live="polite">点击任意一张牌，开始配对。</div>
+</section>
+
+<section class="section facts-section">
+  <div class="section-head" data-reveal>
+    <div>
+      <span class="kicker">SMALL FACTS / 冷知识</span>
+      <h2 class="display-title">八个小知识，<br><em>让聊天多一点光</em></h2>
+    </div>
+    <p class="section-intro">它们不是玄学，而是历史、动物行为与民俗传播留下的有趣细节。</p>
+  </div>
+  <div class="fact-grid">
+<article class="fact-card" data-reveal data-delay="0">
+  <span class="fact-no">01</span>
+  <h3>子时不是“半夜十二点”</h3>
+  <p>子时从 23 时开始，横跨午夜，是十二时辰中唯一跨两天的时段。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="60">
+  <span class="fact-no">02</span>
+  <h3>“丑”不是丑</h3>
+  <p>丑是地支第二位，对应凌晨 1—3 时，也对应农历十二月。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="120">
+  <span class="fact-no">03</span>
+  <h3>龙抬头看的是星</h3>
+  <p>“二月二龙抬头”与东方苍龙七宿中的角宿升起有关，是天文与农时的相遇。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="180">
+  <span class="fact-no">04</span>
+  <h3>越南生肖有猫</h3>
+  <p>受汉文化影响，越南也有十二生肖，但常以猫代替兔。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="0">
+  <span class="fact-no">05</span>
+  <h3>日本生肖的“猪”</h3>
+  <p>日本生肖中的“猪”通常指野猪，而不是家猪，形象更接近山野。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="60">
+  <span class="fact-no">06</span>
+  <h3>生肖不只用来纪年</h3>
+  <p>它还进入时辰、月份、方位、建筑、服饰与戏曲，是一套综合文化编码。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="120">
+  <span class="fact-no">07</span>
+  <h3>兔儿爷不是兔子</h3>
+  <p>老北京兔儿爷是兔首人身的泥塑，披甲执杵，兼具神性与市井趣味。</p>
+</article>
+
+<article class="fact-card" data-reveal data-delay="180">
+  <span class="fact-no">08</span>
+  <h3>生肖年份有两套边界</h3>
+  <p>民间多以春节为界，干支纪年另有以立春为界的说法，讨论时需说明依据。</p>
+</article></div>
+</section>
+
+<section class="closing-section closing-compact">
+  <div class="closing-inner" data-reveal>
+    <span class="kicker">TEST YOURSELF</span>
+    <h2>看完这些，<br><em>敢不敢来一场生肖试炼？</em></h2>
+    <div class="closing-actions">
+      <a class="btn btn-primary" href="quiz.html"><span>开始十道题</span><i aria-hidden="true">→</i></a>
+      <a class="btn btn-ghost" href="match.html"><span>去转合肖盘</span><i aria-hidden="true">✦</i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-orbit" aria-hidden="true"></div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-seal" aria-hidden="true">十二</span>
+      <div>
+        <b>灵兽星河</b>
+        <p>把十二生肖放回故事里，<br>让每一只动物重新醒来。</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <p class="footer-label">继续漫游</p>
+      <nav aria-label="页脚导航">
+        <a href="zodiac.html">生肖图谱</a>
+        <a href="origin.html">生肖源流</a>
+        <a href="culture.html">文化生活</a>
+        <a href="quiz.html">生肖试炼</a>
+        <a href="match.html">传统合肖</a>
+        <a href="journey.html">集印册</a>
+        <a href="about.html">关于作品</a>
+        <a href="credits.html">版权与来源</a>
+      </nav>
+    </div>
+    <div class="footer-meta">
+      <p class="footer-label">作品信息</p>
+      <p>小组署名：罗天祥 · 张绍康</p>
+      <p>项目统筹 / 视觉 / 前端 / 文案：罗天祥</p>
+      <p class="copyright">© 2026 罗天祥。保留所有权利。<br>原创图形、界面、代码与文案未经书面许可，不得复制、改编、商用或以他人名义提交参赛。</p>
+      <p class="footer-version">v1.0.0 · 资料核验 2026-12-03</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>十二生肖 · 灵兽星河</span>
+    <span class="footer-motto">见物 · 见人 · 见天地</span>
+    <a href="credits.html">版权与来源</a>
+  </div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部"><span>↑</span></button>
+
+<noscript><div class="noscript-note">本站的星图与部分互动需要 JavaScript。页面文字、图片和所有超链接仍可正常阅读。</div></noscript>
+<script src="assets/js/zodiac-data.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/culture.js" defer></script>
+</body>
+</html>
